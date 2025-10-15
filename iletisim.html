@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MEUGBU — İletişim | Mehmet Uğur Bulut</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-hero" aria-hidden="true"></div>
+  <header class="header">
+    <div class="brand"><div class="logo"> <img src="assets/logo.png"; height="56px" width="56px" alt="logo"></div><div>
+      <div style="font-weight:700">Mehmet Uğur Bulut</div>
+      <div class="small">MEUGBU — İletişim</div>
+    </div></div>
+    <nav class="nav">
+      <a href="index.html">Anasayfa</a>
+      <a href="hakkinda.html">Hakkında</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>İletişim</h1>
+      <p class="small" style="margin-top:8px">Projeleriniz, sorularınız veya iş birliği talepleriniz için aşağıdaki formu doldurun. Alternatif iletişim: <strong>mehmetugurbulut@hotmail.com</strong></p>
+
+      <div style="margin-top:12px" class="columns">
+        <div class="card">
+          <form onsubmit="return handleContactSubmit(event)" novalidate>
+            <div class="form-row">
+              <div><label>Adınız</label><input id="c_name" type="text" required placeholder="Adınız"></div>
+              <div><label>E-posta</label><input id="c_email" type="email" required placeholder="ornek@ornek.com"></div>
+              <div class="full"><label>Konu</label><input id="c_subject" type="text" placeholder="Kısa konu (opsiyonel)"></div>
+              <div class="full"><label>Mesaj</label><textarea id="c_message" required placeholder="Mesajınızı yazın..."></textarea></div>
+            </div>
+
+            <div style="margin-top:10px" class="row">
+              <button class="btn btn-primary" type="submit">Gönder</button>
+              <button class="btn" type="reset" style="background:transparent;border:1px solid rgba(11,18,32,0.06);">Temizle</button>
+            </div>
+
+            <div id="formMsg" class="small" style="margin-top:10px;display:none"></div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <div style="font-weight:800;margin-bottom:10px">İletişim Bilgileri</div>
+          <div class="contact-info">
+            <div class="info-box"><strong>Adres:</strong><div class="small">Gaziantep, Türkiye</div></div>
+            <div class="info-box"><strong>Telefon:</strong><div class="small">+90 539 928 51 85</div></div>
+            <div class="info-box"><strong>E-posta:</strong><div class="small">mehmetugurbulut@hotmail.com</div></div>
+          </div>
+
+          <div style="margin-top:14px">
+            <div style="font-weight:700;margin-bottom:8px">Sosyal</div>
+            <div class="tiles">
+              <div class="tile"><strong>LinkedIn</strong><div class="small">/mehmetugurbulut</div></div>
+              <div class="tile" style="margin-top:8px"><strong>GitHub</strong><div class="small">/meugbu</div></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <footer style="margin-top:18px"><small>© 2025 Mehmet Uğur Bulut — MEUGBU</small></footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
